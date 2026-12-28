@@ -38,7 +38,7 @@ Since I had some free time over the Christmas holidays, I decided to play **idkt
 
 <br>
 
-There was MANY things funny things that happened in this particular ctf, from mass ban of the most slopping teams, to whatever this is
+There were MANY things funny things that happened in this particular ctf, from mass ban of the most slopping teams, to whatever this is
 
 <img src={rattata} alt="rat">
 
@@ -83,7 +83,7 @@ So yeah, second blood it is. \</3
 
 <img src={warpdrive} alt="WARPDRIVE">
 
-Allow me to explain how i got hooked so much to this challenge.
+Allow me to explain how i got so hooked to this challenge.
 
 <br>
 
@@ -137,7 +137,7 @@ A damn binary
 
 ### REVVING TIME
 
-Since I was NOT going to play rev today, I cryed for backup, and it arrived
+Since I was NOT going to play rev today, I cried for backup, and it arrived
 
 <img src={vego}>
 
@@ -145,7 +145,7 @@ Along with vego, which you might remember from the ThryveCTF, I was joined by Ro
 
 <br>
 
-After some time, we assesed that:
+After some time, we assessed that:
 
 - The binary acts as a sort of gateway/proxy
 - `/flag` and `/import` are protected by it and they return `403`
@@ -158,7 +158,7 @@ Vego also pointed out that the logic itself was a little weird and tried reconst
 
 <br>
 
-Me and Romeo spent about two hours trying everything we could thing of, but, in the end, we managed to discover what proxy was the application using and nothing more.
+Me and Romeo spent about two hours trying everything we could think of, but, in the end, we managed to discover what proxy was the application using and nothing more.
 
 ```HTTP
 HTTP/1.1 301 Moved Permanently
@@ -178,7 +178,7 @@ Location: https://idkthectf-89d708ecba4d-warpdrive-0-0.chals.io//flag
 </html>
 ```
 
-Despite making no sustantial discoveries, I would still like to thank Romeo a lot, even though we didnt pull off anything it was some of the best time i spent playing ctf so far, and that's something that often players ignore. You don't NEED to flag to be happy. You are PLAYING a ctf, and playing is meant to be fun, even when dealing the most slopped-indian-guessiest challenges.  
+Despite making no sustantial discoveries, I would still like to thank Romeo a lot, even though we didnt pull off anything it was some of the best time i spent playing ctf so far, and that's something that often players ignore. You don't NEED to flag to be happy. You are PLAYING a ctf, and playing is meant to be fun, even when dealing the most slopped-guessiest-crazyahh challenges.  
 No more poems now, back to the challenge
 
 <br>
@@ -255,7 +255,7 @@ The flag endpoint just does **NOT EXISTS**, like, for no reason at all TwT
 
 <br>
 
-The rest of the challenge was far more easy, but also far more logorating. 
+The rest of the challenge was much easy, but also much more exausting. 
 
 The `/import` accepted some xml and me and seb tried performing ssti, xxe, even xss, just to discover that there was no xml parser in the backend.
 
@@ -272,7 +272,7 @@ After some MORE fuzzing I managed to encode the quote with
 &apos;
 ```
 
-And oh boy, things took an intresying turn as /notes returned this
+And oh boy, things took an intresting turn as /notes returned this
 
 ```
 500 | db error
