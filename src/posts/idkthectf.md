@@ -28,17 +28,19 @@ published: true
   import waf from '$lib/assets/images/idkthectf/waf.png'
   import leaking from '$lib/assets/images/idkthectf/leaking.png'
   import flag_not_sub from '$lib/assets/images/idkthectf/flag_not_submitting.png'
+  import expl from '$lib/assets/images/idkthectf/expl.png'
+  import meme from '$lib/assets/images/idkthectf/meme.png'
 </script>
 
 Look who's back! :))
 
 <br>
 
-Since I had some free time over the Christmas holidays, I decided to play **idktheCTF**.
+Since I had some free time over the Christmas holidays, I decided to play **idktheCTF**!
 
 <br>
 
-There were MANY things funny things that happened in this particular ctf, from mass ban of the most slopping teams, to whatever this is
+There were MANY funny things that happened in this particular ctf, from the mass ban of the most slopping teams, to whatever this is
 
 <img src={rattata} alt="rat">
 
@@ -46,48 +48,49 @@ BUT! Today, we will try to keep the drama away, we are here to flag after all ;P
 
 ### Team Setup
 
-I initially wanted to play with my team, **CyberStrike**, so I asked a few friends to join me. But uhh- they, probably, were on holiday too, and rightfully so... I ended up playing solo for about 65/70% of the CTF.
+I initially wanted to play with my team, **CyberStrike**, so I asked a few friends to join me. But uhh- they, probably, were on holiday too, so uhh- I ended up playing solo for about 65/70% of the CTF.
+
+I started playing on December 26th and managed to flag all the “easy” challenges relatively quickly (Relic duel sucks dont get me started i hate game hacking aaaa)  
 
 <img src={web_challenges} alt="solved">
-
-## Annoying Notes - 17 Solves
-
-I started playing on December 26th and managed to flag all the “easy” challenges relatively quickly (Relic duel sucks dont get me started i hate game hacking aaaa).  
 
 I then wanted to spice things up a bit, so I moved on to **Annoying Notes**.
 
 <br>
 
-At the time, there were **NO** hints and the challenge had only **ONE** solve. (Funnily enough, that solve was revoked some hours later, as the team who solved it got banned for slopping)
+# Annoying Notes - 17 Solves
+
+*I'll be very quick on this challenge since it's not the focus of this post.*
 
 <br>
 
-I spent about two or three hours on it, and, since nobody else was solving it, the organisers decided to drop a few hints that pretty much gave the whole vuln away >:/
+At the time, there were **NO** hints for the challenge and it only had **ONE** solve
+> (Funnily enough, that solve was revoked some hours later, as the team who solved it got banned for slopping)
 
-<br>
+I spent about two or three hours on it but I eventually gave up and went to sleep.  
+Since nobody else was solving it, the organizers decided to drop <a href="https://www.bugsquad.io/blog/snapchat-bypassing-x-content-type-options-nosniff-through-crlf-to-xss-chain">a few hints</a> that pretty much gave the whole vuln away >:/
 
-Only God knows how much my hands were shaking when I realised I could've got first blood if my goofy ahh hadn't been asleep when the hints dropped. With them, it took me about 20 minutes to solve the challenge. All I had to do was add a little cookie exfiltration to a payload already present in one of the hints x.x
+<img src={expl}>
 
-<br>
+ With them, it took me about *20 minutes* to solve the challenge. All I had to do was add a little cookie exfiltration to a payload already present in one of the hints *x.x*
 
-So yeah, second blood it is. \</3
+<img src={annoying_flag} alt="The Annoying Notes flag" loading="lazy">
+
+Only God knows how much my hands were shaking when I realised I could've got first blood if my goofy ahh hadn't been asleep when the hints dropped.
 
 <img src={almost_blood} alt="Annoying Notes solve">
 
-<details>
-  <summary class="cursor-pointer">Click to see the flag</summary>
-  <img src={annoying_flag} alt="The Annoying Notes flag" loading="lazy">
-</details>
-
-## WARPDRIVE - 5 Solves
-
-<img src={warpdrive} alt="WARPDRIVE">
-
-Allow me to explain how i got so hooked to this challenge.
+So yeah, second blood it is. \</3
 
 <br>
 
-As soon as I flagged annoying notes I posted on #general to let the author know how *happy* and *grateful* i was to play such a challenge
+# WARPDRIVE - 5 Solves
+
+<img src={warpdrive} alt="WARPDRIVE">
+
+>Allow me to explain how i got so hooked to this challenge.
+
+As soon as I flagged annoying notes I posted on `#general` to let the author know how *happy* and *grateful* i was to play such a challenge
 
 <img src={coming4u} alt="Ronny sharing the Annoying Notes solve in Discord">
 
@@ -251,13 +254,13 @@ It could be possible for us to also reach `/flag` right? :D
 <br>
 
 **WRONG**! And the reason is... I DON'T KNOW  
-The flag endpoint just does **NOT EXISTS**, like, for no reason at all TwT
+The flag endpoint just does **NOT EXISTS**, like, for no reason at all TwT  
 
-<br>
+<a href="https://imgflip.com/i/b8zte3"><img src="https://i.imgflip.com/b8zte3.jpg"></a>
 
 The rest of the challenge was much easy, but also much more exausting. 
 
-The `/import` accepted some xml and me and seb tried performing ssti, xxe, even xss, just to discover that there was no xml parser in the backend.
+The `/import` accepted some xml and me and seb tried ssti, xxe, even xss, just to discover that there wasn't even a working xml parser in the backend :skull:
 
 <br>
 
@@ -284,10 +287,13 @@ Once I assessed the vuln I *very masculinely* asked seb to assit me with the sql
 
 <img src={waf}>
 
-I had been grinding the same challenge for about 6 hours already, and I was not even close to finishing but i just needed a break, so I grabbed something to eat.  
-Seb, which i thank again for the patience, carried out most of the sqli, which was boolean based.
+I had been grinding the same challenge for about **6 hours** already, and I was **not even close** to finishing but i just needed a break, so I grabbed something to eat.  
 
 <br>
+
+In the meantime seb, which i thank again for the MASSIVE patience, carried out most of the sqli, which was boolean based.
+
+<a href="https://imgflip.com/i/b8zsr9"><img src="https://i.imgflip.com/b8zsr9.jpg"/></a>
 
 To put it simply, you could escape the SQL context via the quote ('), and inject SQL logic, but you could not see the result directly, as there was no visible output.
 
@@ -309,7 +315,9 @@ At that point he called it a day and went to bed (it was 2 am)
 idk{web-so-easyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy??????
 ```
 
-Right before sleeping he passed me the script he assembled for the flag exfiltration and it was like watching a dish cooked by Cracco 
+Right before sleeping he passed me the script he assembled for the flag exfiltration and it was like GOLD
+
+<img src={meme}>
 
 ```python
 import socket
@@ -363,8 +371,6 @@ def oracle(i, c):
                     chunks.append(data)
 
                 response = b"".join(chunks)
-                # if b"200" in response:
-                #     break
                 # print(response.decode("utf-8", errors="replace"))
 
     except:
@@ -396,7 +402,9 @@ admin' OR (SELECT substr(...) ... )='{c}'-- -
 ```
 I think seb mistakenly wrote it last minute trying to understand why the hell the flag contained like 30 y
 
-Either way, EVENTUALLY, in the middle of the night, I, along with some clarifications from the organizeed, managed to exfiltrate this
+<img src={leaking}>  
+
+Either way, EVENTUALLY, in the middle of the night, I, along with some clarifications from the organisers, managed to exfiltrate this
 
 ```
 idk{web-so-easyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy
@@ -411,7 +419,7 @@ NOW GIVE ME THOSE 100 points RAWR.
 
 ## Conclusions
 
-If you read till this point, my sincere thanks. :)
+If you read till this point, my sincere thanks :3
 
 Here i listed 3 songs that kept me locked in during this absolute torture of a challenge
 
