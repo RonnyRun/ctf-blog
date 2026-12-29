@@ -121,7 +121,7 @@ function adminImport() {
 }
 ```
 
-So uhh at least we know that an endpoint `/import` exists, but its protected by some sort of gateway
+So uhh at least we know that an endpoint `/import` exists, but it's protected by some sort of gateway
 
 ```HTTP
 HTTP/1.1 403 Forbidden
@@ -181,12 +181,12 @@ Location: https://idkthectf-89d708ecba4d-warpdrive-0-0.chals.io//flag
 </html>
 ```
 
-Despite making no sustantial discoveries, I would still like to thank Romeo a lot, even though we didnt pull off anything it was some of the best time i spent playing ctf so far, and that's something that often players ignore. You don't NEED to flag to be happy. You are PLAYING a ctf, and playing is meant to be fun, even when dealing the most slopped-guessiest-crazyahh challenges.  
+Despite making no subtantial discoveries, I would still like to thank Romeo a lot, even though we didnt pull off anything it was some of the best time i spent playing ctf so far, and that's something that often players ignore. You don't NEED to flag to be happy. You are PLAYING a ctf, and playing is meant to be fun, even when dealing the most slopped-guessiest-crazyahh challenges.  
 No more poems now, back to the challenge
 
 <br>
 
-After some time, I understood what Vego menat with "wierd logic", take a look at this:  
+After some time, I understood what Vego meant with "weird logic", take a look at this:  
 
 The binary checks for Transfer-Encoding only in the first bytes of the line
 
@@ -207,7 +207,7 @@ you would be ignoring the fact that all the `\r\n` are internally parsed and int
 
 ### PARSING DIFFFFF
 
-Some HTTP parser, like OpenResty (which me and Romeo found before), treat `\n` as a line terminator, but our binary does **NOT**.
+Some HTTP parsers, like OpenResty (which me and Romeo found before), treat `\n` as a line terminator, but our binary does **NOT**.
 
 It treats `\n` as a terminator *IF AND ONLY IF* it is found at 64 bytes of a line, I'm not going into the details of how that happens but here is the snippet
 
@@ -254,11 +254,11 @@ It could be possible for us to also reach `/flag` right? :D
 <br>
 
 **WRONG**! And the reason is... I DON'T KNOW  
-The flag endpoint just does **NOT EXISTS**, like, for no reason at all TwT  
+The flag endpoint just does **NOT EXIST**, like, for no reason at all TwT  
 
 <a href="https://imgflip.com/i/b8zte3"><img src="https://i.imgflip.com/b8zte3.jpg"></a>
 
-The rest of the challenge was much easy, but also much more exausting. 
+The rest of the challenge was much easy, but also much more exhausting. 
 
 The `/import` accepted some xml and me and seb tried ssti, xxe, even xss, just to discover that there wasn't even a working xml parser in the backend :skull:
 
@@ -275,7 +275,7 @@ After some MORE fuzzing I managed to encode the quote with
 &apos;
 ```
 
-And oh boy, things took an intresting turn as /notes returned this
+And oh boy, things took an interesting turn as /notes returned this
 
 ```
 500 | db error
@@ -283,7 +283,7 @@ And oh boy, things took an intresting turn as /notes returned this
 
 ### SQLI in 2026??
 
-Once I assessed the vuln I *very masculinely* asked seb to assit me with the sql injection here's how it went:
+Once I assessed the vuln I *very masculinely* asked seb to assist me with the sql injection here's how it went:
 
 <img src={waf}>
 
